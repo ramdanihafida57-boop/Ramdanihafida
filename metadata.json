@@ -1,0 +1,8 @@
+{
+  "name": "Remix مطعم النعيم — بني درار",
+  "description": "الموقع الرسمي لمطعم النعيم ببني درار: أطباق مغربية أصيلة، طواجن فخارية، مشويات على الفحم، كسكس تقليدي، وحجز الطاولات والطلبات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
